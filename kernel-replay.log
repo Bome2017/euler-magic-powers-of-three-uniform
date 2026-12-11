@@ -1,0 +1,12 @@
+Lean (version 4.36.0, x86_64-apple-darwin24.6.0, commit 611c117bfaf7b7ae1cfcf246ce6fba31e8f509e9, Release)
+Compiling Separation
+'EulerAudit.separate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'EulerAudit.uniformProducts' depends on axioms: [propext, Classical.choice, Quot.sound]
+Compiling TensorBridge
+'Papers.arxiv_2609_05530.isOrthogonalityFactor_quaternionRotation' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'Papers.arxiv_2609_05530.exists_proper_eulerMagic_three_pow_of_distinctProducts' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS 2 modules including audit if present

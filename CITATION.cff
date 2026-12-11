@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: Please cite the author when referring to the powers-of-three proof and its software.
+title: Uniform proper Euler magic matrices at powers of three
+authors:
+- family-names: Mehat
+  given-names: Sanjit Singh
+  affiliation: Independent Researcher
+version: 1.0.0
+type: software
+date-released: '2026-12-11'
+repository-code: https://github.com/Bome2017/euler-magic-powers-of-three-uniform
+url: https://github.com/Bome2017/euler-magic-powers-of-three-uniform/releases/tag/v1.0.0
